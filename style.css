@@ -1,0 +1,236 @@
+:root {
+    --main-color: #ff4757;
+    --dark-color: #2f3542;
+    --light-bg: #f1f2f6;
+}
+
+body { font-family: 'Tahoma', sans-serif; margin: 0; direction: rtl; background: var(--light-bg); }
+
+header { background: var(--dark-color); color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+nav a { color: white; text-decoration: none; margin: 0 10px; }
+
+.container { max-width: 1100px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; }
+
+.hero { background: #dfe4ea; text-align: center; padding: 100px 20px; }
+.hero h1 { font-size: 3rem; color: var(--dark-color); }
+
+.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+.product-card { border: 1px solid #ddd; padding: 15px; text-align: center; border-radius: 10px; }
+.product-card img { width: 100%; height: 200px; object-fit: cover; }
+
+.btn { background: var(--main-color); color: white; border: none; padding: 10px 25px; cursor: pointer; border-radius: 5px; text-decoration: none; display: inline-block; }
+
+.product-flex { display: flex; gap: 40px; align-items: center; }
+.product-flex img { width: 50%; }
+
+footer { background: var(--dark-color); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+
+input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+/* الحاوية الكبيرة اللي شايلاهم */
+.products-grid {
+    display: flex;
+    flex-wrap: wrap; /* عشان لو الصور كتير تنزل سطر جديد */
+    gap: 20px; /* مسافة بين الصورتين */
+    justify-content: center; /* توسيط الصور في نص الصفحة */
+    padding: 20px;
+}
+
+/* الكارت بتاع كل شوز */
+.product-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    width: 280px; /* عرض الكارت */
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.product-card img {
+    width: 100%; /* الصورة تملا الكارت */
+    height: 200px;
+    object-fit: cover; /* عشان الصورة متتمطش */
+    border-radius: 5px;
+}
+
+.add-to-cart-btn {
+    background-color: #e74c3c; /* نفس اللون الأحمر في صورتك */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #c0392b;
+}
+/* 1. الإعدادات العامة - General Setup */
+:root {
+    --main-color: #1a1a1a;    /* أسود شيك */
+    --accent-color: #ff4757;  /* أحمر رياضي للبراند */
+    --text-light: #ffffff;
+    --bg-light: #f4f4f4;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--main-color);
+    line-height: 1.6;
+}
+
+/* 2. الهيدر والقائمة - Navigation Bar */
+#main-header {
+    background: var(--main-color);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+#main-header nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+#main-header nav ul li {
+    margin: 0 15px;
+}
+
+#main-header nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#main-header nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* 3. حاوية المحتوى - Main Container */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    color: var(--main-color);
+}
+
+/* 4. صفحة تفاصيل المنتج - Product Details Specific */
+#image {
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+#image:hover {
+    transform: scale(1.05); /* تأثير تكبير بسيط عند الوقوف على الصورة */
+}
+
+.price {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#description {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+    border-right: 4px solid var(--accent-color);
+    padding-right: 15px;
+}
+
+/* 5. الأزرار - Buttons */
+button.back, .button-shop {
+    background: var(--main-color);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+button.back:hover {
+    background: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+}
+
+/* 6. صفحة الأسئلة الشائعة - FAQ Styling */
+details {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+details[open] {
+    background: #fff;
+    border: 1px solid var(--accent-color);
+}
+
+summary {
+    font-weight: bold;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+/* 7. الفوتر - Footer */
+#main-footer {
+    background: var(--main-color);
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* 8. استجابة الشاشات - Responsive Design */
+@media (max-width: 768px) {
+    #main-header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #main-header nav ul li {
+        margin: 8px 0;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+}
